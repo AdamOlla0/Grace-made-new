@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", sans-serif;
+  --font-sans: "Poppins", sans-serif;
+
+  --color-primary: #2A8181;
+  --color-accent: #E68A56;
+  --color-cream: #F8FAFA;
+  --color-ivory: #EBF2F2;
+  --color-charcoal: #111111;
+  --color-warm-gray: #555555;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased font-normal;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-semibold tracking-tight;
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-8 py-3 rounded-full font-semibold uppercase tracking-wider text-[10px] transition-all hover:bg-accent hover:-translate-y-1 shadow-lg;
+}
+
+.btn-outline {
+  @apply border-2 border-primary text-primary px-8 py-3 rounded-full font-semibold uppercase tracking-wider text-[10px] transition-all hover:bg-primary hover:text-white hover:-translate-y-1;
+}
+
+.btn-teal {
+  @apply bg-primary text-white px-8 py-3 rounded-full font-semibold uppercase tracking-wider text-[10px] transition-all hover:bg-accent hover:-translate-y-1 shadow-lg;
+}
+
+.section-padding {
+  @apply py-20 md:py-24;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  animation: marquee 10s linear infinite;
+}
