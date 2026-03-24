@@ -219,11 +219,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-20">
             <div className="lg:col-span-4">
               <Link to="/" className="flex items-center space-x-3 mb-8">
-                <div className="w-10 h-10 bg-cream rounded-lg flex items-center justify-center text-primary">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="w-6 h-6">
-                    <path d="M12 3L4 9v12h16V9l-8-6z" />
-                  </svg>
-                </div>
+                <img src={logo} alt="GRACEMADE Logo" className="h-12 object-contain" />
                 <div className="flex flex-col">
                   <span className="font-display text-lg font-bold text-charcoal leading-none tracking-tighter">GRACEMADE</span>
                   <span className="text-[8px] font-bold text-primary tracking-[0.2em] mt-1">HEAL. TRANSFORM. THRIVE.</span>
